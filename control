@@ -4,6 +4,6 @@ Maintainer: PoomSmart
 Author: PoomSmart
 Depends: firmware (>= 8.0), mobilesubstrate, preferenceloader
 Section: Tweaks
-Version: 1.0.0
+Version: 1.2.6
 Architecture: iphoneos-arm
-Description: Manage packages in Cydia via swipe.
+Description: Manages packages in Cydia via swipe.

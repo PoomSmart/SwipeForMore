@@ -1,6 +1,6 @@
-TAGET = iphone:clang:latest:8.0
+export PREFIX = $(THEOS)/toolchain/Xcode11.xctoolchain/usr/bin/
+TARGET = iphone:clang:14.5:8.0
 ARCHS = armv7 arm64
-PACKAGE_VERSION = 1.2.5
 INSTALL_TARGET_PROCESSES = Cydia
 
 include $(THEOS)/makefiles/common.mk

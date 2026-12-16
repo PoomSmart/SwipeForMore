@@ -267,7 +267,6 @@ ProgressController *pc;
 %ctor {
     CFNotificationCenterAddObserver(CFNotificationCenterGetDarwinNotifyCenter(), NULL, &prefsChanged, PreferencesNotification, NULL, CFNotificationSuspensionBehaviorCoalesce);
     prefs();
-    if (enabled) {
-        %init;
-    }
+    if (!enabled) return;
+    %init;
 }
